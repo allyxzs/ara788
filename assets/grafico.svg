@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="214" viewBox="0 0 820 214">
+<rect width="820" height="214" fill="#191423"/>
+<text x="24" y="40" font-family="Georgia,serif" font-size="26" fill="#f3ead8">ARA 788 · GraphQL Studio — custo por campo raiz (demo)</text>
+<text x="24" y="64" font-family="monospace" font-size="13" fill="#b8a8d0">custo total 274 · profundidade 3 · lista multiplica filhos por 10</text>
+<text x="24" y="108" font-family="monospace" font-size="15" fill="#f3ead8">pedido</text>
+<line x1="210" y1="102" x2="214" y2="102" stroke="#8f7fc0" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="214" cy="102" r="11" fill="#e8b33d" stroke="#f3ead8" stroke-width="3"/>
+<text x="234" y="108" font-family="monospace" font-size="15" fill="#f3ead8">3</text>
+<text x="24" y="160" font-family="monospace" font-size="15" fill="#f3ead8">pedidos</text>
+<line x1="210" y1="154" x2="640" y2="154" stroke="#8f7fc0" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="640" cy="154" r="11" fill="#e8b33d" stroke="#f3ead8" stroke-width="3"/>
+<text x="660" y="160" font-family="monospace" font-size="15" fill="#f3ead8">271</text>
+</svg>
