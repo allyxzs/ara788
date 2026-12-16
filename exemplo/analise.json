@@ -1,0 +1,4 @@
+{
+  "schema": "type Query {\n  pedidos(first: Int): [Pedido!]!\n  pedido(id: ID!): Pedido\n  clientes(first: Int): [Cliente!]!\n}\ntype Pedido {\n  id: ID!\n  total: Float!\n  status: String!\n  cliente: Cliente!\n  itens: [Item!]!\n}\ntype Cliente {\n  id: ID!\n  nome: String!\n  email: String\n  pedidos(first: Int): [Pedido!]!\n}\ntype Item {\n  sku: String!\n  quantidade: Int!\n  preco: Float!\n}\n",
+  "query": "query Painel {\n  pedidos(first: 20) {\n    id\n    total\n    status\n    cliente { nome email }\n    itens { sku quantidade }\n  }\n  destaque: pedido(id: \"101\") { id total }\n}\n"
+}
